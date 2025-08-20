@@ -1,0 +1,14 @@
+{
+  "name": "Scrim-s04ja66",
+  "description": "https://scrimba.com/s04ja66/s0km8e9mcv/head",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite": "latest"
+  },
+  "devDependencies": {}
+}
